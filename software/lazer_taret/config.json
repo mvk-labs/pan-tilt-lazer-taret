@@ -1,0 +1,108 @@
+{
+  "serial": {
+    "port": "auto",
+    "baudrate": 115200
+  },
+  "camera": {
+    "index": 0,
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "hfov_deg": 70.0,
+    "latency_s": 0.06,
+    "flip_horizontal": false,
+    "flip_vertical": false
+  },
+  "servo": {
+    "pan_min": 0.0,
+    "pan_max": 180.0,
+    "pan_home": 90.0,
+    "pan_invert": true,
+    "tilt_min": -20.0,
+    "tilt_max": 90.0,
+    "tilt_home": 45.0,
+    "tilt_invert": false,
+    "max_speed_dps": 130.0,
+    "max_accel_dps2": 500.0
+  },
+  "detector": {
+    "model": "yolo11n-pose.pt",
+    "tracker": "botsort_taret.yaml",
+    "confidence": 0.22,
+    "imgsz": 640,
+    "classes": [0],
+    "kpt_conf": 0.30
+  },
+  "identity": {
+    "enabled": true,
+    "friendly_classes": ["admin"],
+    "recheck_interval_s": 0.45,
+    "yunet_model": "models/face_detection_yunet_2023mar.onnx",
+    "arcface_model": "models/arcface/w600k_r50.onnx",
+    "sface_model": "models/face_recognition_sface_2021dec.onnx",
+    "gallery": "models/face_gallery_arcface.npz",
+    "verify_threshold": 0.40
+  },
+  "control": {
+    "filter_alpha": 0.45,
+    "filter_beta": 0.03,
+    "vel_damp": 0.85,
+    "lead_s": 0.02,
+    "deadband_deg": 0.7,
+    "wake_deadband_deg": 1.2,
+    "far_err_deg": 4.5,
+    "far_gain": 0.72,
+    "max_step_deg": 25.0,
+    "send_hz": 30.0,
+    "aim_y": 0.45,
+    "lost_hold_s": 0.4,
+    "lost_home_s": 6.0
+  },
+  "laser": {
+    "power": 5,
+    "auto_laser": true,
+    "auto_off_when_lost": true
+  },
+  "targeting": {
+    "mode": "closest",
+    "target_part": "chest",
+    "hysteresis_factor": 1.28,
+    "switch_frames": 12,
+    "show_skeleton": true
+  },
+  "threat": {
+    "enabled": true,
+    "laser_threshold": 50.0,
+    "laser_release": 35.0,
+    "priority_min_score": 52.0,
+    "priority_margin": 15.0,
+    "decay_per_sec": 18.0
+  },
+  "active_glance": {
+    "enabled": true,
+    "initial_delay_s": 0.8,
+    "max_duration_s": 2.8,
+    "cooldown_s": 7.0,
+    "min_rel_scale": 0.36,
+    "top_margin_frac": 0.16
+  },
+  "patrol": {
+    "enabled": true,
+    "start_delay_s": 2.5,
+    "pan_min_deg": 40.0,
+    "pan_max_deg": 140.0,
+    "tilt_deg": 30.0,
+    "speed_dps": 18.0,
+    "dwell_s": 0.8
+  },
+  "offset": {
+    "enabled": true,
+    "dynamic": true,
+    "ref_bbox_height": 480.0,
+    "offset_x_ref": 8.0,
+    "offset_y_ref": -77.0,
+    "min_offset_y": -150.0,
+    "max_offset_y": -20.0,
+    "smooth_alpha": 0.15
+  }
+}

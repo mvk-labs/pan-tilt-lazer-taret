@@ -1,0 +1,1 @@
+"""Lazer taret PC yazılımı."""

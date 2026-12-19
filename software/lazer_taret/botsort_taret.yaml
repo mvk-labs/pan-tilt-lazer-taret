@@ -1,0 +1,18 @@
+# Lazer Taret icin optimize edilmis BoT-SORT takip ayarlari
+# Pan-tilt kamera hareketini sparseOptFlow (GMC) ile telafi eder.
+
+tracker_type: botsort
+track_high_thresh: 0.22
+track_low_thresh: 0.10
+new_track_thresh: 0.22
+track_buffer: 45
+match_thresh: 0.80
+fuse_score: True
+
+# Hareketli pan-tilt kamera icin kuresel hareket telafisi
+gmc_method: sparseOptFlow
+
+proximity_thresh: 0.5
+appearance_thresh: 0.8
+with_reid: False
+model: auto

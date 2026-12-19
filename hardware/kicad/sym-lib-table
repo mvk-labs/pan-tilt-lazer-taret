@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "LazerTaret")(type "KiCad")(uri "${KIPRJMOD}/LazerTaret.kicad_sym")(options "")(descr "Lazer Taret modülleri"))
+)

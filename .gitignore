@@ -1,0 +1,108 @@
+# ==============================================================================
+# Pan-Tilt Lazer Taret — .gitignore
+# ==============================================================================
+
+# --- Python / Sanal Ortamlar / Tasinabilir Python ---
+tasinabilir_python/
+venv/
+.venv/
+env/
+.pan_tilt_env/
+.zed2_*_env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# --- Videolar & Buyuk Medya ---
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.rrd
+Ham_Videolar/
+Normal_Videolar/
+Test_Videolari/
+Hazir_Video_Test_Ciktilari/
+
+# --- Yapay Zeka Modelleri & Biyometrik Yuz Galerisi ---
+# Modeller Git'e degil GitHub Releases'a veya scripts/download_models.py ile indirilir.
+# w600k_r50.onnx (166 MB) GitHub'in 100 MB tek dosya sinirini asar.
+*.pt
+*.onnx
+*.engine
+*.tflite
+*.safetensors
+*.npz
+*.npy
+*.pth
+*.bin
+models/arcface/
+software/lazer_taret/models/*
+!software/lazer_taret/models/.gitkeep
+
+# --- Gizli Anahtarlar, Sertifikalar & Kisisel Veriler ---
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+.env
+.env.*
+Faturalar/
+tez_dir.txt
+project_root.txt
+
+# --- Yuz Veri Setleri & Yerel Girdiler ---
+Veri Seti/
+face_dataset/
+video_analiz_kareleri/
+
+# --- Derleme Ciktisi, Ikili Dosyalar & Arsivler ---
+*.exe
+!LazerTaret.exe
+!software/lazer_taret/webview2/LazerTaret3DView.exe
+*.dll
+!software/lazer_taret/webview2/Microsoft.Web.WebView2.Core.dll
+!software/lazer_taret/webview2/Microsoft.Web.WebView2.WinForms.dll
+!software/lazer_taret/webview2/WebView2Loader.dll
+*.so
+*.dylib
+*.apk
+*.aab
+*.idsig
+*.class
+*.dex
+*.zip
+*.7z
+*.rar
+*.tar.gz
+build/
+dist/
+.pio/
+_Eski_Referanslar/
+Surum_Gecmisi/
+Arsiv_ve_Referans/
+
+# --- CAD / KiCad / Blender Yedekleri & Loglar ---
+*.blend1
+*.blend2
+*.kicad_prl
+*-backups/
+*.bak
+*.log
+*.csv
+logs/
+evals/
+
+# --- Isletim Sistemi & IDE & Google Drive ---
+desktop.ini
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+.claude/

@@ -1,0 +1,111 @@
+{
+  "turret": {
+    "01_Alt_Taban_Plakasi": {
+      "px": 794.4,
+      "py": 889.9,
+      "z_m": -0.0158
+    },
+    "02_Konik_Pan_Servo_Kaidesi": {
+      "px": 794.3,
+      "py": 790.5,
+      "z_m": 0.0245
+    },
+    "03_Taban_ve_Servo_Vidalari": {
+      "px": 794.3,
+      "py": 753.1,
+      "z_m": 0.0394
+    },
+    "04_Pan_DS3225_25kg_Servo": {
+      "px": 794.3,
+      "py": 703.8,
+      "z_m": 0.0587
+    },
+    "05_U_Tipi_Pan_Tilt_Yoke": {
+      "px": 794.1,
+      "py": 483.0,
+      "z_m": 0.1424
+    },
+    "06_Servo_Horn_ve_Mafsal_Donanimi": {
+      "px": 801.8,
+      "py": 522.9,
+      "z_m": 0.1269
+    },
+    "07_Tilt_DS3225_25kg_Servo": {
+      "px": 747.9,
+      "py": 395.4,
+      "z_m": 0.169
+    },
+    "08_Kamera_Lazer_Tasiyici_Plaka": {
+      "px": 851.2,
+      "py": 387.2,
+      "z_m": 0.1832
+    },
+    "09_Kamera_Arka_Cerceve": {
+      "px": 911.8,
+      "py": 390.4,
+      "z_m": 0.1882
+    },
+    "10_Kamera_On_Kapak": {
+      "px": 967.2,
+      "py": 389.8,
+      "z_m": 0.1937
+    },
+    "11_USB_Kamera_PCB_Lens_JST": {
+      "px": 957.5,
+      "py": 392.0,
+      "z_m": 0.192
+    },
+    "12_Lazer_Kelepcesi": {
+      "px": 832.5,
+      "py": 193.6,
+      "z_m": 0.2476
+    },
+    "13_Lazer_Modulu_ve_Pirinc_Halka": {
+      "px": 810.3,
+      "py": 143.5,
+      "z_m": 0.2629
+    },
+    "14_Taret_Kablolari": {
+      "px": 811.2,
+      "py": 411.1,
+      "z_m": 0.1735
+    }
+  },
+  "box": {
+    "14_Kutu_Kablo_Tesisati": {
+      "px": 827.7,
+      "py": 556.6,
+      "z_m": 0.0194
+    },
+    "15_Kontrol_Kutusu_Govdesi": {
+      "px": 704.0,
+      "py": 700.0,
+      "z_m": 0.0211
+    },
+    "17_Arduino_Uno_R3": {
+      "px": 462.3,
+      "py": 749.0,
+      "z_m": 0.0127
+    },
+    "18_PCA9685_Servo_Surucu": {
+      "px": 554.1,
+      "py": 622.1,
+      "z_m": 0.0127
+    },
+    "19_MOSFET_Lazer_Surucu": {
+      "px": 613.5,
+      "py": 535.8,
+      "z_m": 0.0127
+    },
+    "20_Orion_2x18650_Pil_Paketi": {
+      "px": 876.3,
+      "py": 688.0,
+      "z_m": 0.0137
+    },
+    "21_XL4016_Buck_Konvertor_ve_Anahtar": {
+      "px": 779.5,
+      "py": 874.7,
+      "z_m": 0.0179
+    }
+  }
+}

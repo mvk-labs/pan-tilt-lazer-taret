@@ -1,0 +1,19 @@
+# Pan-Tilt Lazer Taret — Python Gereksinimleri
+#
+# GPU (NVIDIA CUDA 12.6) icin torch/torchvision'i once resmi CUDA indeksinden kurun:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+# CPU kullanacaksaniz asagidaki satirlar yeterlidir.
+
+torch>=2.1.0
+torchvision>=0.16.0
+ultralytics>=8.3.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+scipy>=1.10.0
+lap>=0.5.12
+Pillow>=10.0.0
+pyserial>=3.5
+
+# Windows WASAPI loopback + mikrofon sesli cift video kaydi icin:
+pyaudiowpatch>=0.2.12; sys_platform == "win32"
+imageio-ffmpeg>=0.5.0
